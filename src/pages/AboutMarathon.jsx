@@ -47,7 +47,7 @@ export default function AboutMarathon() {
             </h2>
             <p className="mt-5 text-base leading-7 text-zinc-600">
               Fitness Marathon 2026 is more than a single morning run. It exists to give women
-              across the city a welcoming starting line — building lasting habits around heart
+              across the city a welcoming starting line, building lasting habits around heart
               health, physical strength, and outdoor community activity.
             </p>
             <p className="mt-4 text-base leading-7 text-zinc-600">

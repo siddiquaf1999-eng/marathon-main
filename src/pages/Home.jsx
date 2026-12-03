@@ -92,7 +92,7 @@ export default function Home() {
               </h2>
               <p className="mt-5 text-base leading-7 text-zinc-600">
                 Every stage of the morning is planned around safety, clear route guidance, and
-                practical athlete care — letting runners focus entirely on their own pace.
+                practical athlete care, letting runners focus entirely on their own pace.
               </p>
 
               <div className="mt-8 grid grid-cols-2 gap-x-6 gap-y-4 border-t border-zinc-200 pt-7 text-sm font-medium text-zinc-800">
@@ -196,7 +196,7 @@ export default function Home() {
               {EVENT_DATA.organizer}
             </h2>
             <p className="mt-5 text-base leading-7 text-zinc-600 max-w-xl">
-              An all-women fitness facility operating 24 hours a day, 7 days a week — led by
+              An all-women fitness facility operating 24 hours a day, 7 days a week, led by
               certified female trainers focused on strength training, conditioning, and daily
               active living across Hyderabad.
             </p>

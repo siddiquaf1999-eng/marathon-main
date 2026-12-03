@@ -13,7 +13,7 @@ export default function Footer() {
           <Link to="/" id="footer-logo-link" className="inline-block">
             <img
               src="/logo.png"
-              alt={`${EVENT_DATA.name} — ${EVENT_DATA.organizer}`}
+              alt={`${EVENT_DATA.name} by ${EVENT_DATA.organizer}`}
               className="h-20 sm:h-24 w-auto object-contain"
             />
           </Link>
@@ -75,7 +75,7 @@ export default function Footer() {
       <div className="border-t border-zinc-200">
         <div className="site-container flex flex-col gap-2 py-5 text-xs text-zinc-500 sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {year} {EVENT_DATA.organizer}. All rights reserved.</p>
-          <p>{EVENT_DATA.name} &mdash; {EVENT_DATA.date}</p>
+          <p>{EVENT_DATA.name} &middot; {EVENT_DATA.date}</p>
         </div>
       </div>
     </footer>

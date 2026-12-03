@@ -51,7 +51,7 @@ export default function Terms() {
               <p>
                 Fitness Marathon 2026 is a women-exclusive community running and wellness initiative.
                 Adult female participants (18 years and older) may take part independently, while
-                participants aged 16–17 require written guardian consent.
+                participants aged 16-17 require written guardian consent.
               </p>
               <p>
                 Participants are advised to carry valid government-issued photo identification at
