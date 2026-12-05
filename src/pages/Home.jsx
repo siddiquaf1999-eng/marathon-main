@@ -3,9 +3,12 @@ import Reveal from '../components/Reveal';
 import { ContactBand } from '../components/SectionPrimitives';
 import { Link } from 'react-router-dom';
 import { EVENT_DATA } from '../data/eventData';
+import { GALLERY_IMAGES } from '../data/galleryData';
 import { ArrowRight } from 'lucide-react';
 
 export default function Home() {
+  const featuredGallery = GALLERY_IMAGES.filter((item) => item.homeFeatured).slice(0, 6);
+
   return (
     <div>
       <Hero />
@@ -224,6 +227,64 @@ export default function Home() {
                   </span>
                   <span className="block text-sm font-semibold text-zinc-950">{cell.value}</span>
                 </div>
+              ))}
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* ── Section 5: Race & Community Gallery Preview ─────────────── */}
+      <section id="gallery-section" className="border-t border-zinc-200 bg-white">
+        <div className="site-container py-16 sm:py-20 lg:py-24">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+            <Reveal>
+              <div className="flex items-center gap-2.5 mb-3">
+                <span className="w-5 h-0.5 bg-yellow-400 inline-block" aria-hidden="true" />
+                <p className="eyebrow">Gallery Highlights</p>
+              </div>
+              <h2 className="font-display text-3xl sm:text-4xl font-bold text-zinc-950 tracking-tight leading-[1.12]">
+                Women marathon moments in stride.
+              </h2>
+            </Reveal>
+
+            <Reveal delay={70}>
+              <Link
+                id="home-gallery-link"
+                to="/gallery"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-zinc-950 border-b-2 border-yellow-400 pb-0.5 w-fit hover:text-zinc-700 transition-colors duration-150 shrink-0"
+              >
+                <span>View full gallery ({GALLERY_IMAGES.length} photos)</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </Reveal>
+          </div>
+
+          <Reveal delay={90}>
+            <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {featuredGallery.map((item) => (
+                <Link
+                  key={item.id}
+                  id={`home-gallery-card-${item.id}`}
+                  to="/gallery"
+                  className="group block border border-zinc-200 rounded-md bg-white overflow-hidden transition-colors duration-150 hover:border-zinc-950"
+                >
+                  <div className="aspect-[4/3] w-full overflow-hidden bg-zinc-100">
+                    <img
+                      src={item.src}
+                      alt={item.alt}
+                      loading="lazy"
+                      className={`w-full h-full object-cover ${item.objectPos} transition-transform duration-500 group-hover:scale-[1.03]`}
+                    />
+                  </div>
+                  <div className="px-4 py-3 border-t border-zinc-200 flex items-center justify-between gap-3">
+                    <span className="text-sm font-semibold text-zinc-950 truncate">
+                      {item.title}
+                    </span>
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-500 shrink-0">
+                      {item.category}
+                    </span>
+                  </div>
+                </Link>
               ))}
             </div>
           </Reveal>

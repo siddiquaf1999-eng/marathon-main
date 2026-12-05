@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import AboutMarathon from './pages/AboutMarathon';
+import Gallery from './pages/Gallery';
 import AboutClient from './pages/AboutClient';
 import Terms from './pages/Terms';
 
@@ -34,6 +35,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutMarathon />} />
+            <Route path="/gallery" element={<Gallery />} />
             <Route path="/about-client" element={<AboutClient />} />
             <Route path="/terms" element={<Terms />} />
             <Route path="*" element={<Home />} />

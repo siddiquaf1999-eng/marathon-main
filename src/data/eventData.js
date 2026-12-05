@@ -12,9 +12,9 @@ export const EVENT_DATA = {
   categories: "To be announced",
   city: "Hyderabad, Telangana",
   contact: {
-    phone: "+91 98765 43210",
-    email: "info@femalefitness247.com",
-    whatsapp: "+919876543210"
+    phone: "+91 72070 57323",
+    email: "info@fitnessmarathon.in",
+    whatsapp: "+917207057323"
   },
   heroHighlights: [
     { label: "Event Date", value: "27 Dec 2026", icon: "Calendar" },
@@ -91,6 +91,7 @@ export const EVENT_DATA = {
   navLinks: [
     { label: "Home", to: "/" },
     { label: "About", to: "/about" },
+    { label: "Gallery", to: "/gallery" },
     { label: "About Client", to: "/about-client" },
     { label: "Terms & Conditions", to: "/terms" }
   ]

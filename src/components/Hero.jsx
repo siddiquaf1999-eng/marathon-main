@@ -11,9 +11,9 @@ export default function Hero() {
       {/* Full-Screen Background Image & Scrim Overlay */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         <img
-          src="/indian-runner.jpg"
-          alt="Fitness Marathon 2026"
-          className="w-full h-full object-cover object-[70%_16%] md:object-center animate-hero-bg will-change-transform"
+          src="/hero-marathon.jpg"
+          alt="Women runners competing in Fitness Marathon"
+          className="w-full h-full object-cover object-[56%_24%] md:object-[60%_28%] animate-hero-bg will-change-transform"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-transparent to-black/95 md:hidden" />
         <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-black/95 via-black/60 to-black/0" />
