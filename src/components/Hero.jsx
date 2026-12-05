@@ -56,10 +56,10 @@ export default function Hero() {
             </Link>
             <Link
               id="hero-client-btn"
-              to="/about-client"
+              to="/our-goals"
               className="text-white/70 hover:text-yellow-400 text-sm font-medium transition-colors duration-200 cursor-pointer"
             >
-              About 24x7 Fitness &rarr;
+              Our Goals &amp; Story &rarr;
             </Link>
           </div>
         </div>

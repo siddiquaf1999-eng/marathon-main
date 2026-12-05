@@ -196,7 +196,7 @@ export default function Gallery() {
         eyebrow="Join the Next Edition"
         heading="Want to be part of Fitness Marathon 2026 in Hyderabad?"
         actionLabel="Connect With Organisers"
-        actionTo="/about-client#contact"
+        actionTo="/our-goals#contact"
       />
     </div>
   );

@@ -6,9 +6,9 @@ export const EVENT_DATA = {
   organizer: "24x7 Female Exclusive Fitness Centre",
   tagline: "Promoting health, strength, and an active lifestyle for women across Hyderabad.",
   edition: "2026 Edition",
-  date: "27 December 2026",
+  date: "To Be Announced",
   time: "Morning Flag-Off (Exact timing TBC)",
-  venue: "Hyderabad (Venue TBC)",
+  venue: "To Be Announced",
   categories: "To be announced",
   city: "Hyderabad, Telangana",
   contact: {
@@ -17,7 +17,7 @@ export const EVENT_DATA = {
     whatsapp: "+917207057323"
   },
   heroHighlights: [
-    { label: "Event Date", value: "27 Dec 2026", icon: "Calendar" },
+    { label: "Event Date", value: "To Be Announced", icon: "Calendar" },
     { label: "Host City", value: "Hyderabad", icon: "MapPin" },
     { label: "Community", value: "Women Exclusive", icon: "Users" },
     { label: "Objective", value: "Health & Strength", icon: "Activity" }
@@ -48,7 +48,7 @@ export const EVENT_DATA = {
     { value: "24x7", label: "Female Fitness Centre" },
     { value: "1,000+", label: "Participants Expected" },
     { value: "100%", label: "Women-Led Initiative" },
-    { value: "Dec 27", label: "2026 Event Date" }
+    { value: "TBA", label: "Date & Venue: To Be Announced" }
   ],
   perks: [
     {
@@ -92,7 +92,7 @@ export const EVENT_DATA = {
     { label: "Home", to: "/" },
     { label: "About", to: "/about" },
     { label: "Gallery", to: "/gallery" },
-    { label: "About Client", to: "/about-client" },
+    { label: "Our Goals", to: "/our-goals" },
     { label: "Terms & Conditions", to: "/terms" }
   ]
 };

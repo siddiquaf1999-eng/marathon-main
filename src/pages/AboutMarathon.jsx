@@ -17,7 +17,7 @@ export default function AboutMarathon() {
       a: 'The route includes scheduled hydration and electrolyte checkpoints, route marshals at turns, and dedicated medical first-aid standby coverage.',
     },
     {
-      q: 'How can beginners prepare ahead of December?',
+      q: 'How can beginners prepare ahead of race day?',
       a: '24x7 Female Exclusive Fitness Centre runs regular strength, conditioning, and mobility sessions tailored to help first-time runners build stamina safely.',
     },
     {
@@ -182,7 +182,7 @@ export default function AboutMarathon() {
         eyebrow="Connect With Organisers"
         heading="Need guidance on preparing or joining community runs?"
         actionLabel="Contact 24x7 Fitness"
-        actionTo="/about-client#contact"
+        actionTo="/our-goals#contact"
       />
     </div>
   );

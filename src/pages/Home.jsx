@@ -139,7 +139,8 @@ export default function Home() {
               Morning schedule &amp; key figures.
             </h2>
             <p className="mt-4 text-base leading-7 text-zinc-600">
-              Planned for <strong className="font-semibold text-zinc-950">{EVENT_DATA.date}</strong> in{' '}
+              Event date and venue are{' '}
+              <strong className="font-semibold text-zinc-950">{EVENT_DATA.date}</strong> in{' '}
               {EVENT_DATA.city}. Exact venue details and category distances will be announced ahead
               of event morning.
             </p>
@@ -164,7 +165,7 @@ export default function Home() {
                 <span className="text-xs font-bold uppercase tracking-[0.14em] text-zinc-500">
                   Tentative Morning Schedule
                 </span>
-                <span className="text-xs font-semibold text-zinc-950">27 Dec 2026</span>
+                <span className="text-xs font-semibold text-zinc-950">{EVENT_DATA.date}</span>
               </div>
               {EVENT_DATA.schedule.map((slot) => (
                 <div
@@ -205,10 +206,10 @@ export default function Home() {
             </p>
             <Link
               id="home-client-link"
-              to="/about-client"
+              to="/our-goals"
               className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-zinc-950 border-b-2 border-yellow-400 pb-0.5 hover:text-zinc-700 transition-colors duration-150"
             >
-              <span>Learn about 24x7 Fitness Centre</span>
+              <span>Explore our goals &amp; 24x7 Fitness</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </Reveal>
@@ -296,7 +297,7 @@ export default function Home() {
         eyebrow="Event Enquiries"
         heading="Questions about Fitness Marathon 2026 or community training?"
         actionLabel="Contact Our Team"
-        actionTo="/about-client#contact"
+        actionTo="/our-goals#contact"
       />
     </div>
   );

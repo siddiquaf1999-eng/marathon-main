@@ -35,7 +35,7 @@ export function ContactBand({
   eyebrow = 'Stay Informed',
   heading = 'Want updates on the route, dates, or training sessions?',
   actionLabel = 'Reach 24x7 Fitness',
-  actionTo = '/about-client#contact',
+  actionTo = '/our-goals#contact',
 }) {
   return (
     <section id={id} className="brand-stripe bg-zinc-950 text-white">

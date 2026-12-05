@@ -69,7 +69,7 @@ export default function Navbar() {
           <div className="hidden lg:flex items-center shrink-0">
             <Link
               id="nav-contact-btn"
-              to="/about-client#contact"
+              to="/our-goals#contact"
               className={`inline-flex items-center gap-2 px-6 py-2.5 bg-yellow-400 text-black font-black text-xs uppercase tracking-wider transition-all duration-300 rounded-md cursor-pointer border border-transparent ${
                 whiteBar
                   ? 'hover:bg-black hover:text-yellow-400 hover:border-black'
@@ -131,7 +131,7 @@ export default function Navbar() {
           <div className="pt-2 border-t border-zinc-100">
             <Link
               id="mobile-contact-btn"
-              to="/about-client#contact"
+              to="/our-goals#contact"
               onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center gap-2 py-3 bg-yellow-400 text-black hover:bg-black hover:text-yellow-400 border border-transparent hover:border-black font-black text-xs uppercase tracking-wider rounded-md transition-all duration-300 cursor-pointer"
             >

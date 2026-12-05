@@ -30,9 +30,9 @@ export default function Terms() {
           <Reveal>
             <div className="max-w-4xl border-l-4 border-yellow-400 bg-zinc-50 px-6 py-5 mb-12 text-sm sm:text-base text-zinc-600 leading-7">
               These guidelines apply to general information published for Fitness Marathon 2026,
-              organised by <strong className="text-zinc-950">{EVENT_DATA.organizer}</strong> on{' '}
-              <strong className="text-zinc-950">{EVENT_DATA.date}</strong> in{' '}
-              <strong className="text-zinc-950">{EVENT_DATA.city}</strong>. Specific event-day
+              organised by <strong className="text-zinc-950">{EVENT_DATA.organizer}</strong> in{' '}
+              <strong className="text-zinc-950">{EVENT_DATA.city}</strong> (Date &amp; Venue:{' '}
+              <strong className="text-zinc-950">{EVENT_DATA.date}</strong>). Specific event-day
               briefings and category notices will be issued directly by the organiser ahead of the run.
             </div>
           </Reveal>
@@ -148,7 +148,7 @@ export default function Terms() {
         eyebrow="Need Clarification?"
         heading="Reach out directly to 24x7 Female Exclusive Fitness Centre."
         actionLabel="Contact Our Team"
-        actionTo="/about-client#contact"
+        actionTo="/our-goals#contact"
       />
     </div>
   );

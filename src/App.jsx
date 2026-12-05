@@ -1,11 +1,11 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import AboutMarathon from './pages/AboutMarathon';
 import Gallery from './pages/Gallery';
-import AboutClient from './pages/AboutClient';
+import OurGoals from './pages/OurGoals';
 import Terms from './pages/Terms';
 
 function ScrollHandler() {
@@ -36,7 +36,8 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutMarathon />} />
             <Route path="/gallery" element={<Gallery />} />
-            <Route path="/about-client" element={<AboutClient />} />
+            <Route path="/our-goals" element={<OurGoals />} />
+            <Route path="/about-client" element={<Navigate to="/our-goals" replace />} />
             <Route path="/terms" element={<Terms />} />
             <Route path="*" element={<Home />} />
           </Routes>
